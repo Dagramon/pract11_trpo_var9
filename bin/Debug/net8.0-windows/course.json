@@ -1,0 +1,22 @@
+{
+  "type": "section",
+  "name": "Курсс",
+  "children": [
+    {
+      "type": "section",
+      "name": "Раздел 1",
+      "children": [
+        {
+          "type": "material",
+          "name": "Материал 1",
+          "durationMinutes": 45
+        },
+        {
+          "type": "material",
+          "name": "Материал 2",
+          "durationMinutes": 45
+        }
+      ]
+    }
+  ]
+}
